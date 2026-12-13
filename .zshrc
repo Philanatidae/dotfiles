@@ -46,6 +46,12 @@ elif [[ -n $zsh_hl_install ]] && [[ -o interactive ]]; then
 fi
 unset zsh_hl zsh_hl_install
 
+# @todo Move to .zshrc.local
 if [[ "$OSTYPE" != darwin* ]]; then
     alias task=go-task
 fi
+
+if [ -f "$HOME/.zshrc.local" ]; then
+    source "$HOME/.zshrc.local"
+fi
+
