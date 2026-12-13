@@ -29,6 +29,16 @@ return {
             filetypes = { 'c', 'cpp', 'objc', 'objcpp', },
             -- single_file_support = false,
         })
+        vim.lsp.config('html', {
+            settings = {
+                html = {
+                    format = {
+                        indentInnerHtml = true,
+                        extraLiners = '',
+                    },
+                },
+            },
+        })
         -- mason-lspconfig starts most LSPs automatically, with these exceptions:
         --  - flutter-tools: dartls
 
